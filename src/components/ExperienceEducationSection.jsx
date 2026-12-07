@@ -27,7 +27,7 @@ const EDUCATION = [
   },
   {
     role: '10th & 12th standard',
-    place: 'Delhi Public School , Dwarka · 2020 & 2023',
+    place: 'Delhi Public School , Dwarka · 2021 & 2023',
     description:
       'Completed secondary and senior secondary education with a focus on building a strong academic foundation.',
   },
