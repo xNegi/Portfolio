@@ -120,13 +120,13 @@ export default function ContactSection() {
             >
               View Resume
             </a>
-            <a
+            {/* <a
               href="/AryanNegi_Resume (V1).pdf"
               className="btn btn-ghost"
               download
             >
               Download Resume
-            </a>
+            </a> */}
           </div>
         </div>
       </section>
